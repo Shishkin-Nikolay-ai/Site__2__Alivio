@@ -1,0 +1,810 @@
+html {
+  box-sizing: border-box;
+}
+*, *::before, *::after{
+  box-sizing: inherit;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+body {
+    margin: 0;padding: 0;
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+}
+:root {
+    --font-color: #292929;
+    --font-color-2: #424242;
+    --button-color: #01996D;
+    --lorem-color: #484848;
+}
+
+.section__1 {
+    margin: 0;padding: 0;
+    max-width: 1920px;
+    min-height: 980px;
+}
+.top {
+    margin: 0;padding: 0;
+    max-width: 1920px;
+    min-height: 85px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section__1__top__container {
+    margin: 0;
+    padding: 0;
+    max-width: 1369.03px;
+    min-height: 51px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.section__1__nav {
+    max-width: 557px;
+    min-height: 24px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    flex-wrap: wrap;
+    /* Why Alivio */
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+    /* identical to box height */
+    color: var(--font-color);
+}
+.section__1__of__button {
+    margin: 0;
+    margin-left: 110px;
+    padding: 0;
+    max-width: 277px;
+    min-height: 51px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.section__1__sign__in {
+    margin: 0;padding: 0;
+    width: 94px;
+    height: 51px;
+    display: flex;
+    justify-content: flex-start;
+    text-align: center;
+    align-items: center;
+    /* Sign in */
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: #000000;
+}
+.section__1__button {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 7px;
+    width: 183px;
+    height: 51px;
+
+    /* 13:20:13:20 */
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    /* identical to box height, or 125% */
+    text-align: center;
+    color: #FFFFFF;
+    background-color: var(--button-color);
+}
+.under__top {
+    margin: 0;padding: 0;
+    max-width: 1920px;
+    min-height: 895px;
+    background-image: url(../imagine/Section__1/Section__1__Under__top__BG.png);
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.under__top__container {
+    margin: 0;padding: 0;
+    padding-top: 175px;
+    padding-left: 275px;
+    max-width: 715px;
+    min-height: 384px;
+    width: 100%;
+}
+.be__aware {
+    margin: 0;padding: 0;
+    max-width: 440px;
+    min-height: 148px;
+    /* Be aware, Manage well. */
+    font-family: 'Georgia', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 65px;
+    line-height: 74px;
+    color: var(--button-color);
+}
+.under__top__container__lorem {
+    margin: 0;padding: 0;
+    margin-top: 30px;
+    max-width: 420px;
+    min-height: 123px;
+    /* Everyone experiences stress in different ways. Let Alivio guide you, in a personalized journal experience, to overcome your stress. */
+    /* Body 1 */
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 31px;
+    color: var(--lorem-color);
+}
+.under__top__button {
+    /* 13:20:13:20 */
+    margin: 0;padding: 0;
+    margin-top: 18px;
+    max-width: 227px;
+    min-height: 65px;
+    width: 100%;
+    border: 0;
+    border-radius: 7px;
+    color: #FFFFFF;
+    background-color: var(--button-color);
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    /* identical to box height, or 125% */
+    text-align: center;
+}
+.section__2 {
+    margin: 0;padding: 0;
+    margin-bottom: -35px;
+    padding-top: 169px;
+    padding-left: 50px;
+    max-width: 1920px;
+    min-height: 1606px;
+    display: flex;
+    justify-content: center;
+}
+.section__2__container {
+    margin: 0;padding: 0;
+    max-width: 1420px;
+    min-height: 1386px;
+    width: 100%;
+}
+.section__2__container__how__it__works {
+    margin: 0;padding: 0;
+    /* How it works */
+    font-style: normal;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 157%;
+    /* identical to box height, or 38px */
+    color: var(--font-color-2);
+}
+.section__2__container__top {
+    margin: 0;padding: 0;
+    max-width: 1391px;
+    min-height: 290px;
+    width: 100%;
+}
+.section__2__container__understand__and__release__and__lorem {
+    margin: 0;padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    max-width: 1391px;
+    min-height: auto;
+    display: flex;
+    flex-wrap: wrap;
+
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    hyphens: auto;
+}
+.section__2__container__understand__and__release {
+    margin: 0;padding: 0;
+    max-width: 584px;
+    min-height: 158px;
+    margin-right: 148px;
+    /* Understand & Release the stress in 3 steps */
+    font-family: 'Georgia';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 157%;
+    /* or 79px */
+    color: var(--button-color);
+}
+.section__2__container__lorem {
+    display: block;
+    max-width: 671px;
+    width: 100%;
+    min-height: 269px;
+    padding-top: 23px;
+    /* Alivio offers as many journals it takes, tackling different areas such as anxiety, overwhelmedness, sadness, or anger, and a variety of personal causes, to help you become aware of your emotions, and guide you in how to manage stress. */
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0.1px;
+    /* or 30px */
+    color: var(--font-color-2);
+}
+.section__2__container__under__top {
+    margin: 0;padding: 0;
+    max-width: 1413px;
+    min-height: 1059px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.section__2__container__under__top__blocks {
+    margin: 0;padding: 0;
+    max-width: 1413px;
+    min-height: 1386px;
+    width: 100%;
+}
+.section__2__container__under__top__blocks:nth-child(1) {
+    max-width: 390px;
+    min-height: 937px;
+    margin-right: 20px;
+}
+.section__2__container__under__top__blocks:nth-child(2) {
+    margin-top: 290px;
+    max-width: 392px;
+    min-height: 854px;
+}
+.section__2__container__under__top__blocks:nth-child(3) {
+    margin-top: 53px;
+    max-width: 441px;
+    min-height: 856px;
+}
+.section__2__personalize__block {
+    margin: 0;padding: 0;
+    background-image: url(../imagine/Section__2/BG__01.png);
+    background-repeat: no-repeat;
+}
+.section__2__personalize__text__block {
+    max-width: 181px;
+    min-height: 45px;
+    margin-bottom: 55px;
+    padding-top: 55px;
+    padding-left: 88px;
+}
+.section__2__wright__and__understand__block {
+    margin: 0;padding: 0;
+    margin-bottom: 55px;
+    padding-top: 50px;
+    padding-left: 70px;
+    background-image: url(../imagine/Section__2/BG__02.png);
+    background-repeat: no-repeat;
+    max-width: 392px;
+    min-height: 45px;
+}
+.section__2__alivio__block {
+    margin: 0;padding: 0;
+    margin-bottom: 45px;
+    padding-left: 124px;
+    padding-top: 55px;
+    background-image: url(../imagine/Section__2/BG__03.png);
+    background-position: 5px 5px;
+    background-repeat: no-repeat;
+    max-width: 226px;
+    min-height: 45px;
+}
+.section__2__container__under__top__head__text {
+    /* Personalize */
+    font-family: 'Georgia';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 150%;
+    color: #000000;
+}
+.section__2__container__under__top__lorem__1 {
+    margin: 0;padding: 0;
+    margin-bottom: 60px;
+    /* Answer a quick survey about how you express yourself, what causes you stress, and what area would you like to work on. This way, we can fully personalize your journal! */
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #424242;
+}
+.section__2__container__under__top__lorem__2 {
+    margin: 0;padding: 0;
+    margin-bottom: 40px;
+    /* Answer a quick survey about how you express yourself, what causes you stress, and what area would you like to work on. This way, we can fully personalize your journal! */
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #424242;
+}
+.section__2__container__under__top__lorem__3 {
+    margin: 0;padding: 0;
+    margin-bottom: 50px;
+    /* Answer a quick survey about how you express yourself, what causes you stress, and what area would you like to work on. This way, we can fully personalize your journal! */
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #424242;
+}
+.section__2__container__under__top__picture {
+    margin: 0;padding: 0;
+}
+.section__2__container__under__top__personalize {
+    max-width: 390px;
+    min-height: 492px;
+    background-image: url(../imagine/Section__2/Personalize__enter.png);
+    display: flex;
+    justify-content: flex-end;
+}
+.inter__picture {
+    margin: 0;padding: 0;
+    max-width: 185px;
+    min-height: 144px;
+    width: 100%;
+    height: 100%;
+    padding-top: 225px;
+}
+.section__3 {
+    margin: 0;padding: 0;
+    padding-top: 229px;
+    max-width: 1920px;
+    min-height: 922px;
+    background-color: #245852;
+    display: flex;
+    justify-content: center;
+}
+.section__3__container {
+    max-width: 1506.84px;
+    width: 100%;
+    min-height: 516.11px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.section__3__container__left {
+    margin: 0;padding: 0;
+    margin-right: 25px;
+    padding-top: 85px;
+    max-width: 580px;
+    min-height: 252px;
+    width: 100%;
+    color: #FFFFFF;
+}
+.section__3__container__text__big {
+    margin: 0;padding: 0;
+    margin-bottom: 32px;
+    /* Let's hear about Kayla's success story */
+    font-family: 'Georgia';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 157%;
+}
+.section__3__container__text__lorem {
+    margin: 0;padding: 0;
+    margin-bottom: 55px;
+    /* See how well Alivio works in a real customer’s life. */
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 157%;
+}
+.section__3__button {
+    margin: 0;padding: 0;
+    max-width: 238px;
+    min-height: 65px;
+    width: 100%;
+    border: 0;
+    border-radius: 7px;
+    color: #FFFFFF;
+    background-color: var(--button-color);
+    /* 13:20:13:20 */
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    /* identical to box height, or 125% */
+    text-align: center;
+}
+.section__3__container__right {
+    position: relative;
+    width: 100%;
+    max-width: 895.84px; /* Укажите ваш размер */
+}
+.hidden-checkbox { display: none; }
+.media-wrapper {
+    display: block;
+    position: relative;
+    cursor: pointer;
+    line-height: 0;
+}
+.section__3__image__background {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.section__3__image__foreground {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    transition: opacity 0.3s;
+}
+.video-content {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 3;
+}
+#play-trigger:checked ~ .media-wrapper .video-content {
+    display: block;
+}
+#play-trigger:checked ~ .media-wrapper .section__3__image__foreground {
+    display: none; /* Скрываем кнопку Play при запуске */
+}
+.section__4 {
+    margin: 0;
+    padding: 120px 275px 168px;
+    max-width: 1920px;
+    min-height: 936px;
+    display: flex;
+    justify-content: center;
+}
+.section__4__container {
+    max-width: 1370px;
+    width: 100%;
+    min-height: 648px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.section__4__container__left {
+    margin: 0;padding: 0;
+    margin-right: 85px;
+    width: 91%;
+    max-width: 699.37px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foto__of__girl,
+.card__on__girl {
+    display: block;
+    margin: 0;
+    width: 91%;
+    height: auto;
+}
+.foto__of__girl {
+    position: relative;
+    z-index: 0;
+    width: 100%;
+    left: 28%;
+    bottom: 5%;
+}
+.card__on__girl {
+    position: relative;
+    z-index: 1;
+    width: 48%;
+    top: 28%;
+    right: 75%;
+}
+.section__4__container__right {
+    margin: 0;padding: 0;
+    max-width: 584px;
+    min-height: 413px;
+}
+.section__4__our__product__text {
+    /* Our product */
+    font-style: normal;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 157%;
+    /* or 39px */
+    color: var(--font-color-2);
+}
+.section__4__you__tell__text {
+    padding-top: 13px;
+    /* You tell us your stress, We make your diary */
+    font-family: 'Georgia';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 157%;
+    color: var(--button-color);
+}
+.section__4__lorem__text {
+    margin: 0;padding: 0;
+    margin-bottom: 30px;
+    padding-top: 18px;
+    /* Everyone experiences it, and in different ways. Let Alivio guide you, in a personalized journal experience, to overcome your stress. */
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 31px;
+    color: var(--lorem-color);
+}
+.section__4__button {
+    margin: 0;padding: 0;
+    max-width: 227px;
+    min-height: 65px;
+    width: 100%;
+    border: 0;
+    border-radius: 7px;
+    color: #FFFFFF;
+    background-color: var(--button-color);
+    /* 13:20:13:20 */
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    /* identical to box height, or 125% */
+    text-align: center;
+}
+.section__5 {
+    margin: 0;padding: 0;
+    max-width: 1920px;
+    min-height: 654px;
+    background-image: url(../imagine/Section__5/Background__picture.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+.section__5__container {
+    margin: 0;padding: 0;
+    padding-top: 55px;
+    padding-left: 275px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.section__5__container__alivio__text {
+    /* Alivio */
+    font-family: 'Avenir', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 39px;
+    line-height: 55px;
+    color: #FFFFFF;
+}
+.section__5__container__usually__text {
+    /* Pricing */
+    padding: 0;
+    display: block;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 30px;
+    /* identical to box height */
+    color: #FFFFFF;
+}
+.section__5__nav__text {
+    padding-top: 22px;
+    padding-bottom: 15px;
+}
+@media screen and (max-width: 1915px) {
+    .section__4__container__right {
+        padding-top: 20px;
+    }
+}
+@media screen and (max-width: 1440px) {
+    .top {
+        margin: 0;padding: 0;
+        margin-bottom: 10px;
+    }
+    .section__1__top__container {
+        margin: 0;padding: 0;
+        padding-left: 10px;
+        padding-right: 10px;
+        display: flex;
+        justify-content: space-around;
+    }
+    .section__1__logo {
+        margin: 0;padding: 0;
+        padding-right: 20px;
+    }
+    .section__1__nav__text {
+        margin: 0;padding: 0;
+        padding-top: 10px;
+        padding-left: 5px;
+        display: flex;
+        justify-content: flex-start;
+    }
+    .section__1__of__button {
+        margin: 0;padding: 0;
+        padding-top: 20px;
+    }
+    .section__1__sign__in {
+        display: flex;
+        justify-content: center;        
+    }
+    .section__2 {
+        margin: 0;padding: 0;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .section__2__container__under__top__blocks:nth-child(1) {
+        margin: 20px;
+    }
+    .section__2__container__under__top__blocks:nth-child(2) {
+        margin: 20px;
+    }
+    .section__2__container__under__top__blocks:nth-child(3) {
+        margin: 20px;
+    }
+    .section__3 {
+        padding: 20px;
+    }
+    .section__3__container__left {
+        margin: 0;padding: 0;
+    }
+    .section__3__container__right {
+        margin-top: 20px;
+    }
+    .section__4 {
+        padding: 50px;
+    }
+    .section__4__container {
+        display: flex;
+        justify-content: center;
+    }
+}
+@media screen and (max-width: 800px) {
+    .section__1__nav {
+        margin: 0;padding: 0;
+        padding-top: 20px;
+    }
+    .section__1__nav__text {
+        margin: 0;padding: 0;
+        padding-top: 20px;
+        padding-left: 20px;
+        display: flex;
+        justify-content: flex-start;
+    }
+    .under__top__container {
+        margin: 0;padding: 0;
+        padding-top: 175px;
+        padding-left: 10px;
+    }
+
+    .be__aware {
+        margin: 0;padding: 0;
+        max-width: 440px;
+        min-height: 148px;
+        /* Be aware, Manage well. */
+        font-family: 'Georgia', sans-serif;
+        font-style: normal;
+        font-weight: 700;
+        font-size: 65px;
+        line-height: 74px;
+        color: var(--button-color);
+    }
+    .section__2__container__understand__and__release {
+        margin-right: 0;
+    }
+    .section__2__container__under__top__head__text {
+        white-space: normal;
+        overflow-wrap: break-word;
+        word-break: break-word;
+        hyphens: auto;
+    }
+    .section__2__container__under__top__blocks:nth-child(1) {
+        margin: 20px 0;
+    }
+    .section__2__container__under__top__blocks:nth-child(2) {
+        margin: 20px 0;
+    }
+    .section__2__container__under__top__blocks:nth-child(3) {
+        margin: 0;
+    }
+    .section__2__personalize__block {
+        margin: 0;padding: 0;
+        min-height: 95px;
+    }
+    .section__2__personalize__text__block {
+        margin: 0;padding: 0;
+    }
+    .section__2__wright__and__understand__block {
+        margin: 0;padding: 0;
+        min-height: 95px;
+    }
+    .section__2__alivio__block {
+        margin: 0;padding: 0;
+        min-height: 95px;
+    }
+    .section__3 {
+        margin: 0;padding: 0;
+    }
+    .section__3__container__right {
+        margin: 0;padding: 0;
+    }
+}
+@media screen and (max-width: 700px) {
+    .section__4__container__left {
+        margin: 0;padding: 0;
+        max-height: 600px;
+    }
+    .section__5 {
+        margin: 0;padding: 0;
+        box-sizing: border-box;
+    }
+    .section__5__container {
+        margin: 0;padding: 0;
+        padding: 20px;
+    }
+}
+@media screen and (max-width: 320px) {
+    .under__top__container {
+        margin: 0;padding: 0;
+        padding-left: 10px;
+        padding-top: 10px;
+    }
+    .be__aware {
+        margin: 0;padding: 0;
+        padding-left: 10px;
+        padding-right: 10px;
+        max-width: 320px;
+        min-height: 100px;
+        /* Be aware, Manage well. */
+        font-family: 'Georgia', sans-serif;
+        font-style: normal;
+        font-weight: 600;
+        font-size: 35px;
+        line-height: 45px;
+        color: var(--button-color);
+    }
+    .under__top__container__of__button {
+        margin: 0;padding: 0;
+        padding: 10px;
+    }
+    .under__top__button {
+        margin: 0;padding: 0;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .section__3__container__button {
+        margin: 0;padding: 0;
+        padding: 10px;
+    }
+    .section__3__button {
+        margin: 0;padding: 0;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .section__4 {
+        margin: 0;padding: 0;
+        padding: 50px;
+        padding-top: 80px;
+
+        white-space: normal;
+        overflow-wrap: break-word;
+        word-break: break-word;
+        hyphens: auto;
+    }
+    .section__4__container__of__button {
+        margin: 0;padding: 0;
+        padding: 10px;
+    }
+    .section__4__button {
+        margin: 0;padding: 0;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
